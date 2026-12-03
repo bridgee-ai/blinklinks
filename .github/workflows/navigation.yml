@@ -1,0 +1,35 @@
+name: Navigation contracts
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  javascript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: node --test
+  dart:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        sdk: ['3.0.7', 'stable']
+    defaults:
+      run:
+        working-directory: packages/blinklinks
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b
+        with:
+          sdk: ${{ matrix.sdk }}
+      - run: dart pub get --offline
+      - run: dart analyze
+      - run: dart run tool/test.dart

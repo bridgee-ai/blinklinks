@@ -1,6 +1,11 @@
 # BlinkLinks: self-hosted links reference, v0.1.1
 
-Only link navigation is in scope: canonical HTTPS deep links, web/store fallback, associated-domain metadata examples and portable Android referrer encoding and parsing. The MIT license applies only to this repository. No Bridgee account, SDK, private core, paid attribution, tracking, hosted deployment or service is included. No dependencies, credentials, actual application IDs or certificates are provided.
+The [Dart/Flutter navigation SDK](packages/blinklinks/README.md) is available in
+`packages/blinklinks`. It parses app-owned link routes without a paid plan or
+attribution credentials. Native association and signed-device setup remain
+required. The JavaScript static reference below is unchanged.
+
+Only link navigation is in scope: canonical HTTPS deep links, web/store fallback, associated-domain metadata examples and portable Android referrer encoding and parsing. The MIT license applies only to this repository. No Bridgee account, proprietary attribution SDK, private core, paid attribution, tracking, hosted deployment or service is included. No dependencies, credentials, actual application IDs or certificates are provided.
 
 ## Run locally, no account or install
 Use Node 20+; run `npm test`, then `npm start`. Open http://127.0.0.1:8789/ → **Try link /p/42**. The fallback page provides dummy web/store targets; do not use those apps. The developer example validates the route and fixtures; nothing is deployed.
