@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "source": "actual panel publication compiler; synthetic application identifiers; not deployed",
+  "first": {
+    "schema": 1,
+    "owner": "QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ",
+    "origin": "https://comhora.com.br",
+    "generation": 1,
+    "links": {
+      "campanha": {
+        "version": 1,
+        "active": true,
+        "config": {
+          "host": "https://comhora.com.br",
+          "web": "https://comhora.com.br/servicos/?category=Hidr%C3%A1ulica",
+          "slug": "campanha",
+          "android": true,
+          "ios": false,
+          "androidApp": "br.comhora.customer.pilot",
+          "cert": "AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA"
+        },
+        "pageSha256": "b97dff1c34246576ce888eebc95e1db1b8052a2774e1b5160047f29024f0ea7b"
+      }
+    }
+  },
+  "edited": {
+    "schema": 1,
+    "owner": "QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ",
+    "origin": "https://comhora.com.br",
+    "generation": 2,
+    "links": {
+      "campanha": {
+        "version": 2,
+        "active": true,
+        "config": {
+          "host": "https://comhora.com.br",
+          "web": "https://comhora.com.br/servicos/?category=El%C3%A9trica",
+          "slug": "campanha",
+          "android": true,
+          "ios": false,
+          "androidApp": "br.comhora.customer.pilot",
+          "cert": "AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA"
+        },
+        "pageSha256": "b26905e18a1a69389c373cbc1e3d641ff2dcfe5528c995c32454c8469de97840"
+      }
+    }
+  },
+  "inactive": {
+    "schema": 1,
+    "owner": "QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ",
+    "origin": "https://comhora.com.br",
+    "generation": 3,
+    "links": {
+      "campanha": {
+        "version": 2,
+        "active": false,
+        "config": {
+          "host": "https://comhora.com.br",
+          "web": "https://comhora.com.br/servicos/?category=El%C3%A9trica",
+          "slug": "campanha",
+          "android": true,
+          "ios": false,
+          "androidApp": "br.comhora.customer.pilot",
+          "cert": "AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA:AA"
+        },
+        "pageSha256": "695506d5ee2da49e3303a1583d0007d94a293a7f970e6920750ecae8e8adf780"
+      }
+    }
+  }
+}

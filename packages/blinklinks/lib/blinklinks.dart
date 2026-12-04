@@ -1,3 +1,5 @@
+export 'src/manifest.dart';
+
 /// The template format distinguishes otherwise ambiguous destinations.
 enum BlinkLinkFormat { browserDirectory, cliHtml }
 

@@ -33,3 +33,5 @@ jobs:
       - run: dart pub get --offline
       - run: dart analyze
       - run: dart run tool/test.dart
+      - run: dart run tool/manifest_test.dart
+      - run: dart run tool/http_test.dart
